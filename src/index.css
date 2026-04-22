@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700;800&family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "League Spartan", sans-serif;
+  --font-subhead: "Montserrat", sans-serif;
+  
+  --color-light-blue: #c4ddea;
+  --color-navy: #213360;
+  --color-blue-600: #004aad;
+  --color-blue-500: #004aad;
+  --color-blue-700: #213360;
+  --color-blue-900: #213360;
+  --color-blue-100: #c4ddea;
+  
+  --color-yellow-500: #f6cd1c;
+  --color-yellow-600: #e5bc1a;
+  --color-yellow-400: #f6cd1c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 antialiased font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-headline;
+  }
+  h4, h5, h6 {
+    @apply font-subhead font-bold;
+  }
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-white/20;
+}
+
+.section-padding {
+  @apply py-20 lg:py-32;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-900/5;
+}
